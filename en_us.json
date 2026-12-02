@@ -1,0 +1,11 @@
+{
+  "key.invseekey.invsee": "/invsee target player",
+  "key.category.invseekey.main": "Invsee Keybind",
+  "message.invseekey.none": "No player nearby",
+  "message.invseekey.no_look": "You are not looking at a player",
+  "config.invseekey.title": "Invsee Keybind",
+  "config.invseekey.distance": "Max distance: %s blocks",
+  "config.invseekey.look": "Only when looking at player: %s",
+  "config.invseekey.keybind": "Keybind: %s",
+  "config.invseekey.keybind_wait": "> Press a key... (ESC = unbind) <"
+}

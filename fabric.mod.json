@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "invseekey",
+  "version": "${version}",
+  "name": "Invsee Keybind",
+  "description": "Per Keybind /invsee auf den nächsten Spieler in deiner Nähe (clientseitig). Keybind auch über Mod Menu einstellbar.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.invseekey.InvseeKeyClient"],
+    "modmenu": ["de.invseekey.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

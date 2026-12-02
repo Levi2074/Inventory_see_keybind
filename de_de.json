@@ -1,0 +1,11 @@
+{
+  "key.invseekey.invsee": "/invsee Zielspieler",
+  "key.category.invseekey.main": "Invsee Keybind",
+  "message.invseekey.none": "Kein Spieler in der Nähe",
+  "message.invseekey.no_look": "Du schaust keinen Spieler an",
+  "config.invseekey.title": "Invsee Keybind",
+  "config.invseekey.distance": "Max. Distanz: %s Blöcke",
+  "config.invseekey.look": "Nur beim Anschauen: %s",
+  "config.invseekey.keybind": "Keybind: %s",
+  "config.invseekey.keybind_wait": "> Taste drücken... (ESC = entfernen) <"
+}
